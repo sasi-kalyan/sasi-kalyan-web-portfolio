@@ -1,19 +1,25 @@
-import { createRoot } from 'react-dom/client'
-import { StrictMode } from 'react'
-import Navbar from './components/Navbar'
-import Profile from './components/Profile'
-import './App.css'
-import Footer from './components/Footer'
+
+import Navbar from './_static/Navbar.jsx';
+import About from './_static/About.jsx';
+import Footer from './_static/Footer.jsx';
+import Root from './components/Root.jsx';
+import Collection from './components/Collection.jsx';
+import {BrowserRouter, Routes, Route} from 'react-router-dom';
 
 function App() {
-  createRoot(document.getElementById("root")).render(
-    <StrictMode>
-      <div className="app">
+
+  return (
+    <BrowserRouter>
+      <section className="min-h-screen flex flex-col">
         <Navbar />
-        <Profile />
+        <Routes>
+          <Route path="/" element={<About />} />
+          <Route path="/root" element = {<Root />} />
+          <Route path="/collection" element = {<Collection />} />
+        </Routes>
         <Footer />
-      </div>
-    </StrictMode>
+      </section>
+    </BrowserRouter>
   )
 }
 
