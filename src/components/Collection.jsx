@@ -1,15 +1,13 @@
 
 
+import temp from "../assets/temp.png";
+import anime003 from "../assets/anime_003.jpg";
+import anime006 from "../assets/anime_006.jpg";
+import anime004 from "../assets/anime_004.jpg";
+
 function Collection() {
 
-        const anime = [
-        "src/assets/temp.png",
-        "src/assets/anime_003.jpg",
-        "src/assets/temp.png",
-        "src/assets/anime_006.jpg",
-        "src/assets/temp.png",
-        "src/assets/anime_004.jpg"
-    ]
+        const anime = [temp, anime003, temp, anime006, temp, anime004]
 
     return(
 
