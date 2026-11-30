@@ -2,8 +2,9 @@
 
 @theme {
 
-    --color-main-color: #40B5AD;
-    --font-sans: "DM Sans", sans-serif;
+    --color-main-color:#A7C7E7;
+    --color-font-color: rgb(62, 67, 73);
+    --font-sans: "Times New Roman", Times, serif;
     --font-google-sans-code: "Google Sans Code", monospace;
     --animate-marquee: marquee 20s linear infinite;
 

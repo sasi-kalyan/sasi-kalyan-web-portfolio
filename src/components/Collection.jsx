@@ -3,19 +3,19 @@
 function Collection() {
 
         const anime = [
-        "src/assets/monster.png",
-        "src/assets/monster.png",
-        "src/assets/monster.png",
-        "src/assets/monster.png",
-        "src/assets/monster.png",
-        "src/assets/monster.png"
+        "src/assets/temp.png",
+        "src/assets/anime_003.jpg",
+        "src/assets/temp.png",
+        "src/assets/anime_006.jpg",
+        "src/assets/temp.png",
+        "src/assets/anime_004.jpg"
     ]
 
     return(
 
-         <section className="flex flex-col flex-1 gap-5">
-            <section className="mt-25 flex flex-col gap-5">
-                <h2 className="text-2xl font-normal">Anime Collection</h2>
+         <section className="flex flex-col flex-1 gap-5 text-font-color m-5">
+            <section className="mt-25 flex flex-col gap-2">
+                <h2 className="text-2xl font-normal">There really are no Easter Eggs in this program</h2>
                 <div className="overflow-hidden">
                     <div className="flex w-max gap-10 animate-marquee">
                         {
@@ -28,7 +28,7 @@ function Collection() {
             </section>
 
             <section className="flex flex-col gap-5">
-                <h2 className="text-2xl font-normal">Wallpaper Collection (#ShotOnPixel)</h2>
+                <h2 className="text-2xl font-normal">There really are no Easter Eggs in this program</h2>
                 <div className="overflow-hidden">
                     <div className="flex w-max gap-10 animate-marquee">
                         {
