@@ -4,7 +4,8 @@
 
     --color-main-color:#A7C7E7;
     --color-font-color: rgb(62, 67, 73);
-    --font-sans: "Times New Roman", Times, serif;
+    /* --font-sans: "Times New Roman", Times, serif; */
+    --font-sans: "Lucida Grande", Helvetica, Arial, sans-serif;
     --font-google-sans-code: "Google Sans Code", monospace;
     --animate-marquee: marquee 20s linear infinite;
 
