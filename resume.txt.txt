@@ -1,44 +1,48 @@
+SASI KALYAN KANAKAM
+Java Full Stack Developer | Spring Boot | ReactJS | Microservices | GenAI & AI Agents
+Bengaluru, India | +91 7075873532 | kanakamsasikalyan1@gmail.com | LinkedIn | GitHub
+
 PROFESSIONAL SUMMARY
-Java Backend Engineer with nearly 3 years of experience modernizing and supporting enterprise banking microservices using Java, Spring Boot, REST APIs, Oracle, Linux, and CI/CD. Upgraded 5+ services from Java 8/Spring Boot 2.x to Java 17/Spring Boot 3.x, implemented Spring Security with OAuth2/JWT, resolved 15+ security findings, and expanded automated test coverage beyond 90%. Experienced in production deployments and AI-assisted engineering workflows, including MCP-enabled agents for requirements analysis, code generation, automated testing, and pull-request creation.
+Java Full Stack Developer with nearly 3 years of experience building and modernizing enterprise banking microservices using Java, Spring Boot, REST APIs, Oracle, and CI/CD, with hands-on ReactJS project experience. Upgraded 5+ services from Java 8/Spring Boot 2.x to Java 17/Spring Boot 3.x, resolved 15+ security findings, and raised test coverage beyond 90%. Built MCP-enabled AI agents and agentic systems that automate requirements analysis, code generation, regression testing, and pull-request creation.
 
 TECHNICAL SKILLS
 Languages: Java, Python, SQL, PL/SQL, Bash/Shell Scripting
-Backend Development: Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, Microservices, Design Patterns
-Security & Testing: Spring Security, OAuth2, JWT, JUnit 5, Mockito, Unit Testing, Integration Testing, Code Coverage
-DevSecOps Tools: CodeQL, Veracode, JFrog Xray
-Databases: Oracle, Exadata Cloud@Customer, PostgreSQL, MySQL
-Cloud & DevOps: Microsoft Azure, Docker, Kubernetes, TeamCity, Jenkins, GitHub Actions, CI/CD, Maven
+Backend & Security: Spring Boot, Spring MVC, Spring Data JPA, Hibernate 6, REST APIs, Microservices, Spring Security 6, OAuth2, JWT, Design Patterns
 Frontend: ReactJS, JavaScript, HTML5, CSS3
-AI & Agentic Systems: LLM Orchestration, MCP, AI Agents, Tool Calling, Guardrails, Command Validation, Secret Scrubbing
-Tools & Platforms: Git, GitHub, Bitbucket, Jira, Confluence, Postman, Linux, RHEL, AIX
+AI & Agentic Systems: LLM Orchestration, MCP, AI Agents, Tool Calling, Guardrails
+Testing & DevSecOps: JUnit 5, Mockito, Unit Testing, CodeQL, Veracode, JFrog Xray
+Databases: Oracle, PostgreSQL
+Cloud, DevOps & Tools: Azure, Docker, TeamCity, GitHub Actions, CI/CD, Maven, Git, Bitbucket, Jira, Linux
+(Add Kubernetes, Jenkins or MySQL only if you can answer interview questions on them.)
 
 PROFESSIONAL EXPERIENCE
-Software Developer – Java Backend
-HCLTech, Bengaluru, India | Jan 2024 – Present
+Software Developer – Java Backend | HCLTech – Bengaluru, India (right-aligned) Jan 2024 – Present
 
-Modernized 5+ core banking microservices from Java 8/Spring Boot 2.x to Java 17/Spring Boot 3.x, including jakarta.* migration, Spring Security 6 updates, and Hibernate 6 compatibility improvements.
-Contributed to migrating a legacy AIX-based monolith into separate application and database tiers by moving application workloads to Linux and database workloads to Oracle Exadata Cloud@Customer, supporting integration across 15+ connected systems.
-Applied Java design patterns to multi-system data-processing workflows, modernized legacy Pro*C modules with Bash automation, and tuned Oracle SQL execution on Exadata.
-Supported application-server deployment during Go-Live, using controlled fix-forward procedures to stabilize production instances and avoid application rollbacks.
-Developed Linux monitoring scripts and rsync-based environment synchronization utilities across DEV, UAT, SIT, DR, and PROD, reducing configuration drift and simplifying operational checks.
-Configured multi-service TeamCity CI/CD pipelines with Maven, JFrog Xray, CodeQL, and Veracode security gates to improve release quality and deployment readiness.
-Resolved 15+ security findings involving Spring Security, OAuth2, and JWT, while expanding JUnit 5 and Mockito test coverage beyond 90% across targeted services.
-Built MCP-enabled AI engineering workflows and an agentic test-execution system to analyze requirements, generate code and tests, execute SIT/regression suites after patches, and automate pull-request creation.
-SELECTED PROJECTS
-Agent Penguin – LLM-Assisted RHEL Server Administration
-Python, LLM Orchestration, SSH, SQLite, Guardrails
-
-Built an approval-based LLM assistant that proposes shell commands for remote RHEL servers and executes them only after user approval.
-Implemented command allow-list validation, instruction-based guardrails, secret scrubbing, audit logging, and streamed command-output processing.
-AI Fashion Studio
+Modernized 5+ core banking microservices from Java 8/Spring Boot 2.x to Java 17/Spring Boot 3.x, including jakarta.* migration, Spring Security 6 updates, and Hibernate 6 compatibility.
+Co-engineered the migration of a legacy AIX monolith into separate Linux application and Oracle Exadata Cloud@Customer database tiers, integrating 15+ connected systems.
+Applied Java design patterns to multi-system data-processing workflows, replaced legacy Pro*C modules with maintainable Bash automation, and tuned Oracle SQL on Exadata.
+Supported Go-Live deployment of the migrated application servers and stabilized production using controlled fix-forward procedures, avoiding rollbacks.
+Built Linux monitoring scripts and rsync-based sync utilities across 5 environments (DEV, UAT, SIT, DR, PROD), reducing configuration drift and simplifying daily health checks.
+Configured multi-service TeamCity CI/CD pipelines with Maven and JFrog Xray, CodeQL, and Veracode security gates, blocking vulnerable builds before release.
+Resolved 15+ security findings across Spring Security, OAuth2, and JWT configurations, and expanded JUnit 5 and Mockito coverage to 90%+ on targeted services.
+Built an agentic test-execution system that connects to Linux environments, automatically runs SIT/regression suites after every application patch, and flags regressions before production release, replacing repetitive manual re-testing.
+Built MCP-enabled AI workflows that turn Jira/Confluence requirements into execution plans, code, tests, and GitHub/Bitbucket pull requests.
+PROJECTS
+AI Fashion Studio – Full Stack GenAI Application | GitHub
 Java 17, Spring Boot 3, ReactJS, Python, TensorFlow, Stable Diffusion, PostgreSQL, Docker, Azure
 
-Built an end-to-end AI application using Spring Boot microservices, ReactJS, PostgreSQL, and Azure, integrating Stable Diffusion image generation and TensorFlow-based pose estimation.
-Automated containerized build and deployment workflows using Docker and GitHub Actions.
+Built an end-to-end application with Spring Boot microservices, a ReactJS frontend, and PostgreSQL on Azure, integrating Stable Diffusion image generation and TensorFlow real-time pose estimation.
+Automated containerized builds and deployments using Docker and GitHub Actions.
+Agent Penguin – LLM-Assisted RHEL Server Administration | GitHub
+Python, LLM Orchestration, SSH, SQLite, Guardrails
+
+Built an approval-based LLM assistant that proposes shell commands and runs them on remote RHEL servers over SSH only after user approval.
+Implemented allow-list command validation, secret scrubbing, audit logging, and streamed output handling.
+More projects: github.com/your-username
+
 EDUCATION
-Bachelor of Technology – Computer Science and Engineering
-KKR & KSR Institute of Technology and Sciences, Guntur | 2019 – 2023
+B.Tech in Computer Science & Engineering | KKR & KSR Institute of Technology and Sciences, Guntur, AP (right-aligned) 2019 – 2023
 CGPA: 8.32/10
 
 CERTIFICATIONS
-Java Spring Framework 6 & Spring Boot 3 | Professional Cloud Developer – Google Cloud | Linux Essentials – Cisco | Data Structures and Algorithms – NPTEL
+Professional Cloud Developer – Google Cloud | Java Spring Framework 6 & Spring Boot 3 – Udemy | Data Structures and Algorithms – NPTEL
