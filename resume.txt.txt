@@ -5,6 +5,14 @@ Bengaluru, India | +91 7075873532 | kanakamsasikalyan1@gmail.com | LinkedIn | Gi
 PROFESSIONAL SUMMARY
 Java Full Stack Developer with nearly 3 years of experience building and modernizing enterprise banking microservices using Java, Spring Boot, REST APIs, Oracle, and CI/CD, with hands-on ReactJS project experience. Upgraded 5+ services from Java 8/Spring Boot 2.x to Java 17/Spring Boot 3.x, resolved 15+ security findings, and raised test coverage beyond 90%. Built MCP-enabled AI agents and agentic systems that automate requirements analysis, code generation, regression testing, and pull-request creation.
 
+Java Backend Developer with 3 years of experience in developing, modernizing, and supporting enterprise banking 
+applications using Java, Spring Boot, Microservices, REST APIs, and Oracle. Experienced in modernizing 5+ enterprise 
+microservices from Java 8/Spring Boot 2.x to Java 17/Spring Boot 3.x, including Jakarta namespace migration, Spring 
+Security 6 upgrades, and Hibernate 6 compatibility. Strong experience in enterprise application modernization, Oracle 
+database integration, production deployment support, and CI/CD automation. Resolved 15+ security findings and improved 
+JUnit 5 and Mockito test coverage to 90%+ across targeted services. Additionally, hands-on experience building MCP
+enabled AI engineering workflows and automation solutions. 
+
 TECHNICAL SKILLS
 Languages: Java, Python, SQL, PL/SQL, Bash/Shell Scripting
 Backend & Security: Spring Boot, Spring MVC, Spring Data JPA, Hibernate 6, REST APIs, Microservices, Spring Security 6, OAuth2, JWT, Design Patterns
